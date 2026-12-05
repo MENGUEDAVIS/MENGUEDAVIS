@@ -1,52 +1,39 @@
-<a href="https://ndjanajerry.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Jerry Davis NDJANA MENGUE. Building useful systems. Connecting ideas, people and opportunities."></picture></a>
+## About me
 
-[Portfolio](https://ndjanajerry.com) · [LinkedIn](https://www.linkedin.com/in/jerry-davis-ndjana-mengue-89229627a/) · [AWS Builder Center](https://builder.aws.com/community/@jerrydavis) · [Talks](https://ndjanajerry.com/events/) · [Français](https://ndjanajerry.com/fr/)
+<div align="center">
+<a href="https://ndjanajerry.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="96%" alt="Hey, I'm Jerry Davis. Building useful systems. I work on IT infrastructure and build products that use AI. Systems, networks and telecommunications engineer in Douala, Cameroon." /></picture></a>
+</div>
 
-I work on IT infrastructure and build products that use AI. I also teach what I learn and help communities turn ideas into working projects. Based in Cameroon, connecting systems, software and the people who use them.
+## Live products
 
-## What I’m building
+<div align="center">
+<a href="https://globalnavigator.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gian-dark.svg"><img src="assets/card-gian-light.svg" width="47%" alt="GIAN: moves projects forward and finds relevant opportunities, with AI guidance" /></picture></a>
+<a href="https://hishin.globalnavigator.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hishin-dark.svg"><img src="assets/card-hishin-light.svg" width="47%" alt="HISHIN: turns raw footage into a first edit" /></picture></a>
+<a href="https://konnectik.cm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-konnectik-dark.svg"><img src="assets/card-konnectik-light.svg" width="47%" alt="Konnectik: makes connectivity more accessible" /></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sovereignwatch-dark.svg"><img src="assets/card-sovereignwatch-light.svg" width="47%" alt="SovereignWatch: economic intelligence and monitoring" /></picture>
+<br/>
+<sub>Case studies for every project, including NAICA and NKWEL: <a href="https://ndjanajerry.com/achievements/">ndjanajerry.com/achievements</a></sub>
+</div>
 
-<a href="https://ndjanajerry.com/achievements/gian/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gian-dark.svg"><img src="assets/gian-light.svg" width="100%" alt="GIAN: AI guidance, project progress and relevant opportunities."></picture></a>
+## Professional journey
 
-<a href="https://ndjanajerry.com/achievements/naica/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/naica-dark.svg"><img src="assets/naica-light.svg" width="100%" alt="NAICA: network assurance and intelligence, with human approval for actions."></picture></a>
+<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg"><img src="assets/journey-light.svg" width="96%" alt="Career orbits: 2021, NEF Transit Express (IT support) and Saint Jean Ingénieur (engineering); 2025, Konnectik (CTO), Hinkaku (COO), Likabo (business development) and BC-PME (internship); 2026, CFAO Mobility Cameroon (systems engineer), Localhost Academy (instructor) and AWS 10,000 AIdeas (EMEA regional champion)" /></picture>
+</div>
 
-<a href="https://ndjanajerry.com/achievements/konnectik/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/konnectik-dark.svg"><img src="assets/konnectik-light.svg" width="100%" alt="Konnectik: making connectivity more accessible."></picture></a>
+## Stack
 
-<a href="https://ndjanajerry.com/achievements/hishin/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hishin-dark.svg"><img src="assets/hishin-light.svg" width="100%" alt="HISHIN: agent-assisted video editing."></picture></a>
+<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="96%" alt="Tech stack" /></picture>
+</div>
 
-<a href="https://ndjanajerry.com/achievements/sovereignwatch/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sovereignwatch-dark.svg"><img src="assets/sovereignwatch-light.svg" width="100%" alt="SovereignWatch: economic intelligence with human review."></picture></a>
+<div align="center">
+<a href="https://ndjanajerry.com/connect/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/collab-dark.svg"><img src="assets/collab-light.svg" width="96%" alt="Do you have a project, a question or a chance to work together? I'm open to conversations about infrastructure, cloud, applied AI, teaching and tech communities." /></picture></a>
+</div>
 
-These are product and collaborative projects. Their case studies describe my role and the work behind them.
 
-## Beyond the code
+<div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/community-dark.svg"><img src="assets/community-light.svg" width="100%" alt="GDG Yaoundé organizer, AWS Student Builder Group IUSJC and Data & AI teaching at Localhost Academy."></picture>
+<a href="https://ndjanajerry.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-ndjanajerry-com-dark.svg"><img src="assets/link-ndjanajerry-com-light.svg" height="17" align="center" alt="ndjanajerry.com" /></picture></a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/jerry-davis-ndjana-mengue-89229627a/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="17" align="center" alt="LinkedIn" /></picture></a> &nbsp;&nbsp; <a href="https://builder.aws.com/community/@jerrydavis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-aws-builder-center-dark.svg"><img src="assets/link-aws-builder-center-light.svg" height="17" align="center" alt="AWS Builder Center" /></picture></a> &nbsp;&nbsp; <a href="https://sessionize.com/davis-jerry/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-sessionize-dark.svg"><img src="assets/link-sessionize-light.svg" height="17" align="center" alt="Sessionize" /></picture></a> &nbsp;&nbsp; <a href="https://www.credly.com/users/ndjana-mengue-jerry-davis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-credly-dark.svg"><img src="assets/link-credly-light.svg" height="17" align="center" alt="Credly" /></picture></a>
 
-At **CFAO Mobility Cameroon**, I work on infrastructure and connectivity. Across workshops, talks and community projects, I share what I learn about cloud architecture, networks and practical AI agents.
-
-## My toolbox
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Infrastructure: Linux, Windows Server, Active Directory, networks. Cloud: AWS, Docker, Terraform, GitHub Actions. AI: Bedrock, Strands, Python, APIs. Product: TypeScript, React, Django, PostgreSQL."></picture>
-
-## Building, over time
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="GitHub profile contributions, refreshed daily."></picture>
-
-### A look inside the projects
-
-Default-branch history reviewed on **5 December 2026**. Counts include **all commit authors**, including collaborators and agent identities; they are project history, not a personal contribution score.
-
-| Project | Commits in default-branch history |
-| :--- | ---: |
-| GIAN | 982 |
-| NAICA | 175 |
-| SovereignWatch | 10 |
-| HISHIN | 7 |
-
-The history above is a dated snapshot. The contribution calendar updates daily and follows GitHub’s attribution and visibility rules.
-
-## Next: sharing more in the open
-
-I’m preparing community tools and learning resources for future open source releases. They’ll appear here when they are published and ready to explore.
-
-Have a useful problem to work on, a workshop to build, or an idea to exchange? [Let’s connect](https://ndjanajerry.com/connect/).
+</div>
