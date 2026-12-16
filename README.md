@@ -15,6 +15,29 @@
 <sub>Case studies for every project, including NAICA and NKWEL: <a href="https://ndjanajerry.com/achievements/">ndjanajerry.com/achievements</a></sub>
 </div>
 
+## Open source · The Web Intelligence Lab
+
+<p align="center">
+  <a href="https://github.com/The-Web-Intelligence-Lab"><img src="assets/wil.svg" width="420" alt="Explore The Web Intelligence Lab on GitHub" /></a>
+</p>
+
+When a job board returns zero listings, did the jobs disappear, or did the page change how it loads them? I founded [The Web Intelligence Lab](https://github.com/The-Web-Intelligence-Lab) in Douala to investigate questions like this and share the tools we build along the way.
+
+We use [Context.dev](https://www.context.dev/) to render pages and extract data remotely. Pick the integration that fits your project.
+
+- [scrapy-context-dev](https://github.com/MENGUEDAVIS/scrapy-context-dev) renders JavaScript pages while keeping your Scrapy selectors.
+- [scrapling-context-dev](https://github.com/The-Web-Intelligence-Lab/scrapling-context-dev) lets one spider use native HTTP for static pages and a hosted browser for the rest.
+- [crawl4ai-context-dev](https://github.com/The-Web-Intelligence-Lab/crawl4ai-context-dev) feeds rendered HTML into Crawl4AI for Markdown and structured extraction without running Playwright locally.
+- [context-php-jobs](https://github.com/The-Web-Intelligence-Lab/context-php-jobs) turns job listings from different sites into structured records for PHP applications.
+
+For teams tracking changes over time, [SilentDiff](https://github.com/MENGUEDAVIS/silentdiff) shows what changed in pricing, terms, privacy policies and API documentation.
+
+**Current research · WIL-005**
+
+We're testing how to spot incomplete collections before they overwrite good data.
+
+<sub>I’m a Context.dev ambassador. The Lab is independently maintained.</sub>
+
 ## Professional journey
 
 <div align="center">
